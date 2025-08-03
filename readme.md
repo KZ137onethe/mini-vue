@@ -1,5 +1,7 @@
 # mini-vue
 
+> 该仓库主分支由 “半岛铁盒” 实现，目前迁移到 Github
+
 一个使用 TypeScript 构建的 `mini-vue` 实现，采用 `monorepo` 架构，包含多个包模块以及演练场应用。
 
 ## 项目结构
